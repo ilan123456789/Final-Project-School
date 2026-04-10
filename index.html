@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta content="width=device-width, initial-scale=1.0, shrink-to-fit=no" name="viewport">
+    <meta charset ="UTF-8">
+    <title> Ilan Levin </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <!-- Left horizontal group -->
+    <div id="LeftGroup" class="headerGroup">
+        <button onclick="location.href='#About'">About</button>
+        <button onclick="location.href='#Hero'">Hero</button>
+        <button onclick="location.href='#Mission'">Mission</button>
+    </div>
+
+    <!-- Center Logo -->
+    <h1 id="Logo">
+        <img src="images/websitelogo.jpg" width="40" alt="IL Logo"> Ilan Levin
+    </h1>
+
+    <!-- Right horizontal group -->
+    <div id="RightGroup" class="headerGroup">
+        <button onclick="location.href='#Skills'">Skills</button>
+        <button onclick="location.href='#Images'">Images</button>
+        <button onclick="location.href='#Contact'">Contact</button>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn">&#9776;</button>
+    <div id="mobileMenu">
+        <button onclick="location.href='#About'">About</button>
+        <button onclick="location.href='#Hero'">Hero</button>
+        <button onclick="location.href='#Mission'">Mission</button>
+        <button onclick="location.href='#Skills'">Skills</button>
+        <button onclick="location.href='#Images'">Images</button>
+        <button onclick="location.href='#Contact'">Contact</button>
+    </div>
+</header>
+
+<!-- Modal -->
+<div id="modal">
+    <img src="images/image0.jpeg" width="400" alt="Modal Image">
+</div>
+
+<!-- Sections -->
+<div id='About'>
+    <h2> Why this website</h2>
+    <p>This website is made for the ideas which I have and will create for the course I am taking in College.</p>
+</div>
+
+<div id='Hero'>
+    <h2>Want to know even more (hero)</h2>
+    <p>Later on I will write here more information but for the meantime this is a placeholder with my 
+       <a class="BlueLink" href='#CallToAction'> Call to Action!</a> and you can even click on the picture</p>
+    <div id="meimg">
+        <img class="me" src="images/image0.jpeg" alt='a picture of me' onclick='clicked()'>
+        <img class="me" src="images/image0.jpeg" alt='a picture of me' onclick='clicked()'>
+        <img class="me" src="images/image0.jpeg" alt='a picture of me' onclick='clicked()'>
+    </div>
+    <h2 id='CallToAction'>Call To Action</h2>
+    <p>With this website I want to change the world and implement my ideas for what is to come. You can also see <a class="BlueLink" href="images/resume.jpg">my resume</a></p>
+</div>
+
+<div id='Mission'>
+    <h2>My mission</h2>
+    <p>My mission is to submit this again and do it properly this time and hopefully get it all right and pay attention to the rubric better.</p>
+</div>
+
+<div id='Skills'>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="skill">Organization Skills</div>
+        <div class="skill">Punctual</div>
+        <div class="skill">Fast Learning</div>
+        <div class="skill">Knowledgeable</div>
+        <div class="skill">Friendly</div>
+        <div class="skill">Easy to get along with</div>
+
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+    </div>
+</div>
+
+<div id='Images'>
+    <h2>More Images</h2>
+    <div class="rebbeimages"><img src="images/rebyoel.jpg" alt='Rebbe Yoel'></div>
+    <div class="rebbeimages"><img src="images/rebmoshe.jpeg" alt='Rebbe Moshe'></div>
+    <div class="rebbeimages"><img src="images/rebaharon.jpg" alt='Rebbe Aharon'></div>
+    <div class="rebbeimages"><img src="images/rebzalman.jpg" alt='Rebbe Zalman'></div>
+</div>
+
+<div id='Contact'>
+    <h2>Contact Me</h2>
+    <button class="emailBtn" onclick="location.href='mailto:ilanleivn413@gmail.com?Subject=From%20your%20website?Body=I%20want%20to%20learn%20more'">Email</button>
+    <button class="callBtn" onclick="location.href='tel:9024490799'">Call</button>
+</div>
+
+<footer>
+    <h1><img src="images/websitelogo.jpg" width="30" alt='logo'> ILAN LEVIN 2026 COPYRIGHT</h1>
+</footer>
+
+<script>
+// Mobile menu toggle
+const menuBtn = document.getElementById("mobileMenuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+menuBtn.addEventListener("click", () => {
+    mobileMenu.style.display = mobileMenu.style.display === "flex" ? "none" : "flex";
+});
+
+// Modal toggle
+function clicked() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+window.addEventListener("click", e => {
+    if (!e.target.closest("#me")) {
+        document.getElementById("modal").style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>

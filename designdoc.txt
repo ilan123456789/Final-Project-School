@@ -1,0 +1,1 @@
+so basically i added animation of the skills for them to rotate its just a cool little thing i guess the way i did it is by adding a 100% sector inside of my keyframes which sets the degrees to 360, and then calling the keyframe in the .skill class within the css and i made it work only when hovered over
